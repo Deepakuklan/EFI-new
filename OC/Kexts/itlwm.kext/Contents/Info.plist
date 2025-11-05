@@ -61,9 +61,93 @@
 				<key>WiFi_1</key>
 				<dict>
 					<key>password</key>
+					<string>ithub5620</string>
+					<key>ssid</key>
+					<string>IT HUB</string>
+				</dict>
+				<key>WiFi_10</key>
+				<dict>
+					<key>password</key>
+					<string>pppppppp</string>
+					<key>ssid</key>
+					<string>Deepak 4GG</string>
+				</dict>
+				<key>WiFi_11</key>
+				<dict>
+					<key>password</key>
+					<string>pppppppp</string>
+					<key>ssid</key>
+					<string>Deepak</string>
+				</dict>
+				<key>WiFi_12</key>
+				<dict>
+					<key>password</key>
+					<string>pppppppp</string>
+					<key>ssid</key>
+					<string>Deepak New</string>
+				</dict>
+				<key>WiFi_13</key>
+				<dict>
+					<key>password</key>
+					<string>pppppppp</string>
+					<key>ssid</key>
+					<string>5</string>
+				</dict>
+				<key>WiFi_2</key>
+				<dict>
+					<key>password</key>
+					<string>pppppppp</string>
+					<key>ssid</key>
+					<string>Jindal 4GG</string>
+				</dict>
+				<key>WiFi_3</key>
+				<dict>
+					<key>password</key>
+					<string>pppppppp</string>
+					<key>ssid</key>
+					<string>Jindal 4G</string>
+				</dict>
+				<key>WiFi_4</key>
+				<dict>
+					<key>password</key>
+					<string>12341234</string>
+					<key>ssid</key>
+					<string>Renu_4G</string>
+				</dict>
+				<key>WiFi_5</key>
+				<dict>
+					<key>password</key>
 					<string>pppppppp</string>
 					<key>ssid</key>
 					<string>Jindal 5G</string>
+				</dict>
+				<key>WiFi_6</key>
+				<dict>
+					<key>password</key>
+					<string>pppppppp</string>
+					<key>ssid</key>
+					<string>Vikas Jindal</string>
+				</dict>
+				<key>WiFi_7</key>
+				<dict>
+					<key>password</key>
+					<string>aaaaaaaa</string>
+					<key>ssid</key>
+					<string>free</string>
+				</dict>
+				<key>WiFi_8</key>
+				<dict>
+					<key>password</key>
+					<string>pppppppp</string>
+					<key>ssid</key>
+					<string>Jindal</string>
+				</dict>
+				<key>WiFi_9</key>
+				<dict>
+					<key>password</key>
+					<string>pppppppp</string>
+					<key>ssid</key>
+					<string>Tenda_80EC50 2</string>
 				</dict>
 			</dict>
 		</dict>
